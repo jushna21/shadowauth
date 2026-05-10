@@ -1,0 +1,71 @@
+.logs-wrapper {
+  padding: 30px;
+  background: #f5f7fb;
+  min-height: 100vh;
+}
+
+.logs-title {
+  font-size: 26px;
+  margin-bottom: 20px;
+  color: #1a2b4c;
+}
+
+.logs-container {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+/* Log Card */
+.log-card {
+  background: #ffffff;
+  border-left: 5px solid #4cafef;
+  padding: 15px 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+  transition: transform 0.2s ease;
+}
+
+.log-card:hover {
+  transform: translateY(-3px);
+}
+
+/* Header */
+.log-header {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 8px;
+  font-size: 14px;
+  color: #777;
+}
+
+/* Time */
+.log-time {
+  font-weight: 500;
+}
+
+/* Trust Score Badge */
+.log-score {
+  background: #e3f2fd;
+  color: #1565c0;
+  padding: 3px 10px;
+  border-radius: 20px;
+  font-size: 12px;
+}
+
+/* Message */
+.log-message {
+  font-size: 16px;
+  color: #333;
+  font-weight: 500;
+}
+
+/* Empty state */
+.no-logs {
+  padding: 20px;
+  background: #fff;
+  border-radius: 10px;
+  text-align: center;
+  color: #999;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.05);
+}

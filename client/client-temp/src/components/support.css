@@ -1,0 +1,22 @@
+.support-container {
+  padding: 40px;
+}
+
+.support-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+.support-card {
+  background: linear-gradient(135deg, #0a1f44, #133b7a);
+  color: white;
+  padding: 25px;
+  border-radius: 16px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+  transition: transform 0.3s;
+}
+
+.support-card:hover {
+  transform: translateY(-6px);
+}

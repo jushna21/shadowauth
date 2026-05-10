@@ -1,0 +1,82 @@
+/* NAVBAR CONTAINER */
+.navbar {
+  height: 70px;
+  background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 24px;
+  color: white;
+  box-sizing: border-box;
+}
+
+/* LOGO SECTION */
+.logo-section {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  cursor: pointer;
+  margin-right: 40px;   /* 👈 THIS creates space */
+}
+
+
+.logo-img {
+  height: 38px;
+  width: auto;
+}
+
+.logo-text {
+  font-size: 20px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  color:  #facc15;
+}
+
+/* NAV LINKS (CENTER) */
+.nav-links {
+  display: flex;
+  gap: 18px;
+  flex: 1;                 /* 🔥 keeps links centered */
+  justify-content: center;
+  align-items: center;
+}
+
+.nav-links a {
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 14px;
+  padding: 6px 10px;
+  border-radius: 6px;
+  transition: background 0.2s ease, color 0.2s ease;
+}
+
+.nav-links a:hover {
+  background: rgba(255, 255, 255, 0.15);
+}
+
+/* LOGOUT BUTTON (SMALL & CLEAN) */
+.logout-btn {
+  background: #ffd21f;
+  color: #000;
+  border: none;
+  padding: 6px 16px;      /* 👈 smaller height & width */
+  border-radius: 18px;    /* 👈 less rounded */
+  font-size: 13px;        /* 👈 smaller text */
+  font-weight: 600;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.logout-btn:hover {
+  background: #ffc400;
+}
+
+
+.logout-btn:hover {
+  background: #fde047;
+  transform: translateY(-1px);
+}
+
+.logout-btn:active {
+  transform: scale(0.97);
+}

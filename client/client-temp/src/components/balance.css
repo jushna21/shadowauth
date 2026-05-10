@@ -1,0 +1,39 @@
+.balance-container {
+  max-width: 550px;
+  margin: 50px auto;
+  background: linear-gradient(135deg, #0a1f44, #143a7b);
+  padding: 35px;
+  border-radius: 16px;
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.25);
+  color: #ffffff;
+  text-align: center;
+}
+
+.balance-title {
+  font-size: 26px;
+  margin-bottom: 15px;
+  letter-spacing: 1px;
+}
+
+.balance-amount {
+  font-size: 42px;
+  font-weight: bold;
+  margin: 25px 0;
+}
+
+.balance-subtext {
+  font-size: 14px;
+  color: #d1d9ff;
+}
+
+.balance-card {
+  margin-top: 30px;
+  background: rgba(255, 255, 255, 0.15);
+  padding: 20px;
+  border-radius: 12px;
+}
+
+.balance-card p {
+  margin: 8px 0;
+  font-size: 15px;
+}

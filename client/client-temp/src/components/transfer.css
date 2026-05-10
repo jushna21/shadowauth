@@ -1,0 +1,145 @@
+/* Main Page Layout */
+
+/* Page Centering Wrapper */
+.transfer-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 80vh;
+  background-color: #f5f7fa;
+  padding: 20px;
+}
+
+
+/* Card Layout */
+.transfer-card {
+  width: 100%;
+  max-width: 600px;
+  
+  background: #ffffff;
+  padding: 40px;
+  border-radius: 14px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+ margin-top: 20px;
+ }
+
+
+ 
+
+
+/* Title */
+.transfer-card h2 {
+  text-align: center;
+  margin-bottom: 30px;
+  color: #0a1f44;
+  font-size: 26px;
+  font-weight: 600;
+}
+
+/* Form Group */
+.form-group {
+  margin-bottom: 22px;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: 500;
+  color: #333;
+  font-size: 14px;
+}
+
+/* Input Fields */
+.form-group input {
+  width: 100%;
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #dcdcdc;
+  font-size: 14px;
+  transition: all 0.2s ease-in-out;
+}
+.transfer-container {
+  width: 100%;
+  max-width: 700px;
+}
+
+/* Input Focus Effect */
+.form-group input:focus {
+  outline: none;
+  border-color: #0a1f44;
+  box-shadow: 0 0 0 3px rgba(10, 31, 68, 0.1);
+}
+
+/* Button */
+.primary-btn {
+  width: 100%;
+  margin-top: 10px;
+  padding: 14px;
+  background: linear-gradient(135deg, #0a1f44, #143a7b);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 15px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s ease-in-out;
+}
+
+.primary-btn:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 6px 15px rgba(20, 58, 123, 0.25);
+}
+/* Security Bar */
+.security-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #f4f7ff;
+  padding: 15px 25px;
+  border-radius: 10px;
+  margin-bottom: 25px;
+  font-size: 14px;
+}
+
+/* Risk Badge */
+.risk-badge {
+  padding: 6px 14px;
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: 600;
+  color: white;
+}
+
+.risk-badge.low {
+  background-color: #28a745;
+}
+
+.risk-badge.medium {
+  background-color: #ffc107;
+  color: black;
+}
+
+.risk-badge.high {
+  background-color: #dc3545;
+}
+
+/* Warning Banner */
+.warning-banner {
+  background: #ffe5e5;
+  color: #b30000;
+  padding: 12px 20px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+  font-size: 14px;
+}
+
+/* Success Box */
+.success-box {
+  margin-top: 20px;
+  padding: 12px;
+  background: #e6ffed;
+  color: #1e7e34;
+  border-radius: 8px;
+  font-size: 14px;
+}
+

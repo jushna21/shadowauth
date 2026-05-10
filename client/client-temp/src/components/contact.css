@@ -1,0 +1,33 @@
+.contact-container {
+  padding: 40px;
+  max-width: 700px;
+  margin: auto;
+}
+
+.contact-card {
+  background: linear-gradient(135deg, #0a1f44, #133b7a);
+  color: white;
+  padding: 20px;
+  border-radius: 14px;
+  margin-bottom: 30px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+.contact-form input,
+.contact-form textarea {
+  width: 100%;
+  padding: 14px;
+  margin-bottom: 15px;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+}
+
+.contact-form button {
+  width: 100%;
+  padding: 14px;
+  background: #ffd200;
+  border: none;
+  border-radius: 10px;
+  font-weight: bold;
+  cursor: pointer;
+}

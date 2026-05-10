@@ -1,0 +1,85 @@
+.transactions-wrapper {
+  display: flex;
+  justify-content: center;
+  padding: 60px 20px;
+}
+
+.transactions-card {
+  width: 100%;
+  max-width: 900px;
+  background: white;
+  padding: 30px;
+  border-radius: 14px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+}
+
+.transactions-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 25px;
+}
+
+.transactions-header h2 {
+  margin: 0;
+  font-size: 24px;
+  color: #0a1f44;
+}
+
+.view-all-btn {
+  background: #0a1f44;
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.transactions-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.transactions-table th {
+  text-align: left;
+  padding: 12px;
+  font-size: 14px;
+  background: #f5f7fa;
+  color: #555;
+}
+
+.transactions-table td {
+  padding: 14px 12px;
+  border-bottom: 1px solid #eee;
+  font-size: 14px;
+}
+
+.transactions-table tr:hover {
+  background: #f9fbff;
+}
+
+.debit {
+  color: #dc3545;
+  font-weight: 600;
+}
+
+.credit {
+  color: #28a745;
+  font-weight: 600;
+}
+.fraud-alert{
+background:#ffe6e6;
+color:#cc0000;
+padding:10px;
+border-radius:6px;
+margin-bottom:15px;
+font-weight:bold;
+}
+.drift-alert{
+background:#fff3cd;
+color:#856404;
+padding:10px;
+margin-bottom:15px;
+border-radius:5px;
+font-weight:bold;
+}

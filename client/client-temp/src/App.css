@@ -1,0 +1,33 @@
+/* About section */
+#about p {
+  font-size: 1.1rem;
+  line-height: 1.8;
+  color: #555;
+}
+
+/* Contact and Login forms */
+form {
+  max-width: 500px;
+  margin: auto;
+}
+
+form input, form textarea {
+  border-radius: 5px;
+}
+
+/* Hero Button */
+#home button {
+  font-size: 1.2rem;
+  padding: 0.7rem 1.5rem;
+}
+body {
+  margin: 0;
+  background-color: #f4f6f9;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.page-container {
+  max-width: 1100px;
+  margin: 40px auto;
+  padding: 20px;
+}
